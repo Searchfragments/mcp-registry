@@ -1,0 +1,19 @@
+name: search-fragments
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - search
+    - research
+    - fact-checking
+    - ai
+    - remote
+about:
+  title: Search Fragments
+  description: "The verdict engine for AI agents and the people who use them: a sourced answer, leads to follow, or not reachable. Built to decline rather than guess. For research, fact-checking and finding what you half remember, Search Fragments aggregates across search engines and primary sources into one verdict, with an improvement engine that learns from corrections."
+  icon: https://searchfragments.com/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://searchfragments.com/api/mcp
